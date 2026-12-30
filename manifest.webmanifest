@@ -1,0 +1,11 @@
+{
+  "name": "Relay Protocol",
+  "short_name": "Relay Protocol",
+  "description": "Two minds. One mission. One signal gets through.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080d17",
+  "theme_color": "#080d17",
+  "orientation": "landscape",
+  "icons": [{ "src": "/assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
