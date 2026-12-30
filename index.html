@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d17"><meta name="description" content="Two minds. One mission. One signal gets through."><title>RELAY / PROTOCOL</title><link rel="icon" href="/assets/icon.svg"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/styles.css"><script type="module" src="/src/app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="/">◢ RELAY <span>/ PROTOCOL</span></a><div class="live">● LIVE SIGNAL</div></header>
+<main>
+<section id="home" class="screen">
+<p class="eyebrow">A COOPERATIVE COMMUNICATION CHALLENGE</p><h1>TWO MINDS.<br><em>ONE MISSION.</em></h1><p class="lead">One player sees the route. One player sees the board. Only clear communication gets the signal through.</p>
+<div class="actions"><button id="duo" class="primary">START DUO RELAY ↗</button><button id="solo" class="secondary">SOLO TRAINING</button></div>
+<div class="steps"><article><b>01 / CALLER</b><h2>Read the route</h2><p>See the hidden sequence. Describe each signal in order.</p></article><article><b>02 / OPERATOR</b><h2>Route the signal</h2><p>Listen, identify the symbol and select it on the board.</p></article><article><b>03 / TOGETHER</b><h2>Beat the clock</h2><p>Clear three escalating phases before 60 seconds run out.</p></article></div>
+</section>
+<section id="game" class="screen hidden">
+<div class="hud"><div><small>MISSION SCORE</small><strong id="score">0000</strong></div><div><small>PHASE</small><strong id="phase">01 / 03</strong></div><div><small>TIME LEFT</small><strong id="time">60</strong></div><button id="exit" class="secondary">EXIT</button></div>
+<div class="game-head"><p class="eyebrow" id="modeLabel">DUO RELAY</p><h2 id="phaseTitle">CALIBRATE</h2><p id="instruction">Caller: describe the route. Operator: select the signals in order.</p></div>
+<div class="play-grid"><section class="route-panel"><small>CALLER CONSOLE · ROUTE</small><div id="route" class="route"></div><p id="routeHint">Speak the signal names in order.</p></section><section class="board-panel"><small>OPERATOR CONSOLE · SIGNAL BOARD</small><div id="board" class="board"></div><p id="feedback" aria-live="polite">AWAITING FIRST SIGNAL</p></section></div>
+<div class="bottom"><span id="progress">0 / 3 SIGNALS</span><span>ROLES SWAP AFTER EACH PHASE</span></div>
+</section>
+<section id="result" class="screen hidden"><p class="eyebrow">MISSION DEBRIEF</p><h1 id="resultTitle">ROUTE CLEARED.</h1><div class="result-score"><small>FINAL SCORE</small><strong id="finalScore">0</strong></div><div class="stats"><div><small>ACCURACY</small><b id="accuracy">0%</b></div><div><small>ROUTES CLEARED</small><b id="cleared">0 / 3</b></div><div><small>BEST STREAK</small><b id="streak">0</b></div></div><button id="again" class="primary">RUN IT BACK ↗</button><button id="home" class="secondary">BACK TO HOME</button></section>
+</main><footer><span>RELAY / PROTOCOL</span><span>NO ACCOUNTS · NO TRACKING · PLAY TOGETHER</span></footer>
+</body></html>
