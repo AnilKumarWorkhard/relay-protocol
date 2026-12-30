@@ -1,0 +1,13 @@
+{
+  "name": "relay-protocol",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An asymmetric co-op communication game designed for live esports event booths.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "check": "node --check server.mjs && node --check service-worker.js && node --check src/game-engine.js && node --check src/app.js"
+  },
+  "engines": { "node": ">=20" }
+}
