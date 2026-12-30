@@ -2,6 +2,8 @@
 
 **Two minds. One mission. One signal gets through.**
 
+> **Repository sync in progress:** the local build is tested, but the GitHub repository is not yet a runnable clone. The main UI files (`index.html`, `styles.css`, and `src/app.js`) still need to be published. Do not clone and run this repository until that sync is complete. The complete tested project ZIP is available in the ChatGPT conversation.
+
 Relay Protocol is an original, offline-first cooperative communication mini-game designed for a live esports event booth. One player (the Caller) sees a hidden route. The other (the Operator) sees a randomized signal board. The Caller must describe the route clearly; the Operator must select each signal in the correct order before the 60-second mission clock expires.
 
 This concept intentionally avoids the crowded event-game patterns already visible in the current Cloud9 submission gallery: aim trainers, pure reaction tests, time-management booth queues, multi-game arcades and shot-calling decision games.
