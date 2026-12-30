@@ -1,28 +1,26 @@
 # Build Status — 31 December 2026
 
-## Implemented locally
+## Implemented
 - Original asymmetric-information cooperative game concept.
-- Duo Relay with player-role swap after each phase.
-- Solo memory-training mode.
+- Caller route view and explicit handoff to Operator board view.
+- Duo Relay for two people sharing one screen; role swap is performed by the players between phases.
+- Solo Training with a three-second memory window.
 - Three phases: Calibrate, Interference and Blackout.
-- 60-second mission timer, scoring, streak and accuracy.
-- Spectator mode, keyboard/touch/mouse controls and optional synthesized sound.
-- Local top-five leaderboard and downloadable SVG result card.
-- Responsive UI, PWA manifest and offline app-shell caching.
+- 60-second mission timer, scoring, streak, accuracy and end-of-run summary.
+- Responsive layout, keyboard/mouse/touch input, PWA manifest and offline app-shell cache.
 - Node static server with health endpoint, security headers and path traversal guard.
 
-## Local verification
+## Verification
 - `npm run check`: passed.
 - `npm test`: 15/15 tests passed.
-- Includes 500-session endurance simulation and HTTP server tests.
+- Includes a 500-session deterministic endurance simulation and HTTP server tests.
 
 ## Not yet complete
-- Full source publication to GitHub is in progress.
-- No public live deployment yet.
-- No YouTube demo video yet.
-- No JetBrains IDE usage evidence yet.
-- No event registration, terms acceptance or Devpost submission.
-- No real booth user study or measured player metrics.
+- Public free hosting is not deployed.
+- Public YouTube demo video is not recorded.
+- JetBrains IDE usage evidence is not available.
+- No event registration, rules acceptance or Devpost submission.
+- No human booth user study or device/browser visual QA.
 - No cross-device synchronized leaderboard or remote multiplayer.
 
-Do not claim any of the incomplete items as finished.
+Do not claim any incomplete item as finished.
